@@ -1,0 +1,28 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "GGG Formula Node",
+	"Description": "Blueprint K2 node for authoring float arithmetic expressions directly in the graph. Auto-generates input pins from variable names, evaluates via a recursive-descent parser, and expands to a pure function call at compile time. Supports + - * / and parentheses with up to 8 named float variables.",
+	"Category": "GGG",
+	"CreatedBy": "GuanGuanGames",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "GGGFormulaNode",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "GGGFormulaNodeEditor",
+			"Type": "UncookedOnly",
+			"LoadingPhase": "Default"
+		}
+	]
+}
